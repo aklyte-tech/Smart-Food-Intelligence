@@ -116,10 +116,6 @@ Install the following:
 
 ### 1. Clone the Repository
 
-```bash
-git clone https://github.com/ansarkp10/Smart-Food-Intelligence.git
-cd Smart-Food-Intelligence
-```
 
 ### 2. Backend Setup
 
