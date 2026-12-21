@@ -1,0 +1,1 @@
+.venv/\n__pycache__/\n*.py[cod]\n.env\ndb.sqlite3\nstaticfiles/\nmedia/\n
